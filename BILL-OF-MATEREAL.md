@@ -12,7 +12,7 @@ BILL OF MATERIALS
 |8|LED |Tungsten|red.green.yellow|1|-|
 |9|Screw|Steel metal|25mm|-|-|
 |10|Links with only one bush| Plastic metal|20cm,10cm,5cm|6|-|
-|11|Self inking stamp| Made in ink |Blue| 1|-|
+|11|Clamp| Steel |12mm| 1|-|
 |12|Rectangular box|-|10cm*10cm|1|-|
 |13|IR sensor|-|Glow|1|-|
 |14|Battery|   |9v|  1|-|
