@@ -20,9 +20,9 @@ BILL OF MATERIALS
 |16|Washer| Aluminium |25mm,10mm| 8,6|-|
 |17|Nut |Steel|25mm,10mm|8,6|-|
 |18|C-Channel|Aluminium|2*1mm|3|-|
-|19|motar|-|-|1|-|
-
-
+|19|Motar|-|-|1|-|
+|20|Nylon rod|Nylon|25mm|1|-|
+|21|Bolts|Steel metal|25mm|8|-|
  
 
 
