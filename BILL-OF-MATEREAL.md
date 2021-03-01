@@ -19,7 +19,7 @@ BILL OF MATERIALS
 |15|Single stand wire |Copper|-|10|-|
 |16|Washer| Aluminium |25mm,10mm| 8,6|-|
 |17|Nut |Steel|25mm,10mm|8,6|-|
-|18|C-Channel|-|-|1|-|
+|18|C-Channel|Aluminium|2*1mm|3|-|
 |19|motar|-|-|1|-|
 
 
