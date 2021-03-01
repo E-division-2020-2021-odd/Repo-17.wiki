@@ -23,7 +23,7 @@ BILL OF MATERIALS
 |19|Motar|-|-|1|-|
 |20|Nylon rod|Nylon|25mm|1|-|
 |21|Bolts|Steel metal|25mm|8|-|
- 
+|22|Pipe|Plastic metal|14mm|1|-| 
 
 
 
